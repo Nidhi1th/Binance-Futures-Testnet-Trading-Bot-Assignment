@@ -99,3 +99,19 @@ The app prints:
 - API keys are for Binance Futures Testnet USDT-M.
 - Valid order quantity and price precision depend on symbol filters defined by Binance.
 - Included `logs/market_order.log` and `logs/limit_order.log` are generated in `--simulate` mode to satisfy assignment logging deliverables in environments where API keys are unavailable.
+
+## Submission Complete
+
+- Source code included (`main.py`, `src/`)
+- Documentation included (`README.md`)
+- Dependency file included (`requirements.txt`)
+- Required logs included:
+  - `logs/market_order.log`
+  - `logs/limit_order.log`
+
+Quick verification commands:
+
+```bash
+python main.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001 --simulate --log-file logs/market_order.log
+python main.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 90000 --simulate --log-file logs/limit_order.log
+```
