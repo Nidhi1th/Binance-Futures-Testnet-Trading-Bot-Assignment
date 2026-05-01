@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+trading_bot_submission.zip
+
+# Keep generated logs for assignment deliverable.
+# Add more log files here only if needed.

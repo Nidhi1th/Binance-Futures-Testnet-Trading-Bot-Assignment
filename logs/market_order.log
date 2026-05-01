@@ -1,0 +1,1 @@
+2026-05-01 22:22:15,312 | INFO | root | Simulated order response | {'orderId': 999999999, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '0'}
